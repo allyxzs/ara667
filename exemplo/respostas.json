@@ -1,0 +1,14 @@
+{
+  "respostas": [
+    {"cliente": "Marina", "tipo": "csat", "nota": 5, "evento": "compra_entregue", "comentario": "Entrega rápida, chegou antes do prazo. Ótimo!"},
+    {"cliente": "Marina", "tipo": "nps", "nota": 10, "evento": "primeira_semana_uso", "comentario": "Adorei o produto, recomendo demais"},
+    {"cliente": "João", "tipo": "csat", "nota": 4, "evento": "visita_loja", "comentario": "Atendimento bom, mas a fila demorou"},
+    {"cliente": "João", "tipo": "csat", "nota": 2, "evento": "compra_entregue", "comentario": "A entrega atrasou três dias, péssimo"},
+    {"cliente": "Lúcia", "tipo": "csat", "nota": 3, "evento": "cancelamento", "comentario": "Processo ok, preço era o problema, muito caro"},
+    {"cliente": "anônimo", "tipo": "nps", "nota": 9, "evento": "primeira_semana_uso", "comentario": "Site fácil, pagamento por pix perfeito"},
+    {"cliente": "anônimo", "tipo": "nps", "nota": 7, "evento": "renovacao", "comentario": "Bom, mas o app travou uma vez"},
+    {"cliente": "anônimo", "tipo": "nps", "nota": 4, "evento": "renovacao", "comentario": "Produto quebrou em um mês, defeito de material"},
+    {"cliente": "anônimo", "tipo": "nps", "nota": 10, "evento": "primeira_semana_uso", "comentario": "Suporte excelente, responderam rápido"},
+    {"cliente": "anônimo", "tipo": "csat", "nota": 5, "evento": "atendimento_encerrado", "comentario": "Atendente maravilhoso, resolveu tudo. Meu e-mail é marina@exemplo.com"}
+  ]
+}

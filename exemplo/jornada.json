@@ -1,0 +1,15 @@
+{
+  "cooldown_dias": 30,
+  "max_por_cliente": 4,
+  "eventos": [
+    {"cliente": "Marina", "evento": "compra_entregue", "dia": -40},
+    {"cliente": "Marina", "evento": "atendimento_encerrado", "dia": -38},
+    {"cliente": "Marina", "evento": "primeira_semana_uso", "dia": -33},
+    {"cliente": "Marina", "evento": "renovacao", "dia": -2},
+    {"cliente": "João", "evento": "visita_loja", "dia": -5},
+    {"cliente": "João", "evento": "compra_entregue", "dia": -4},
+    {"cliente": "João", "evento": "atendimento_encerrado", "dia": -1},
+    {"cliente": "Lúcia", "evento": "cancelamento", "dia": -3},
+    {"cliente": "Lúcia", "evento": "atendimento_encerrado", "dia": -1}
+  ]
+}
